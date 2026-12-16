@@ -6,4 +6,4 @@ To permanently add photos, place photo1.jpg, photo2.jpg and photo3.jpg in photos
 
 Deploy: run `npx vercel@latest` from this folder, sign in, choose Other if asked for framework, and then run `npx vercel@latest --prod`. The site is public if deployed without access restrictions.
 
-This is a recreation based on the original site's screenshot, not its original source. The car stickers are simplified vector illustrations. The melody is synthesized in the browser.
+This is a recreation based on the original site's screenshot, not its original source. The car artwork is the supplied cars.webp image, with its surrounding background visually trimmed using CSS. The melody is synthesized in the browser.
